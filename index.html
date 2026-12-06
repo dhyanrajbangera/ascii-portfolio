@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09100e">
+  <meta name="description" content="Dhyan Raj Bangera — engineering student exploring embedded systems, Arduino, electronics, and 3D design.">
+  <title>Dhyan Raj Bangera — Engineering Portfolio</title>
+  <style>
+    :root{color-scheme:dark;--bg:#09100e;--panel:#0d1713;--panel2:#101d18;--line:#233b30;--text:#d9e5dc;--muted:#8da397;--green:#83f0a8;--amber:#ffc875;--cyan:#7ddff0;--mono:"Cascadia Code","SFMono-Regular",Consolas,"Liberation Mono",monospace;--sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 78% 0%,#18372a 0,transparent 36rem),var(--bg);color:var(--text);font:16px/1.65 var(--sans)}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.12;background:repeating-linear-gradient(0deg,transparent 0 3px,#000 4px 5px)}a{color:inherit;text-decoration:none}a:hover{color:var(--green)}button{font:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.mono,.eyebrow,.nav,.prompt,.tag,.project-meta,.status,.footer,.ascii{font-family:var(--mono)}.topbar{position:sticky;top:0;z-index:10;border-bottom:1px solid #284035;background:#09100eeF;backdrop-filter:blur(14px)}.topbar-inner{height:66px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 14px var(--mono);letter-spacing:.02em}.brand b{color:var(--green)}.nav{display:flex;gap:24px;font-size:12px;color:var(--muted)}.nav a:hover{color:var(--green)}.menu{display:none;border:1px solid var(--line);border-radius:6px;background:none;color:var(--green);padding:7px 10px}.hero{padding:86px 0 62px;display:grid;grid-template-columns:1.25fr .75fr;gap:52px;align-items:center}.eyebrow{color:var(--green);font-size:12px;letter-spacing:.12em;text-transform:uppercase}.eyebrow:before{content:"// ";color:var(--amber)}h1{font-size:clamp(42px,7vw,78px);letter-spacing:-.065em;line-height:.98;margin:20px 0 18px;font-weight:760}.hero h1 span{color:var(--green)}.lede{max-width:620px;color:#b0c1b6;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.button{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:6px;padding:10px 15px;font:12px var(--mono);transition:.18s}.button.primary{background:var(--green);color:#0a1510;border-color:var(--green);font-weight:700}.button:hover{transform:translateY(-2px);border-color:var(--green);color:var(--green)}.button.primary:hover{color:#0a1510;background:#a5ffc0}.terminal{border:1px solid #335343;border-radius:10px;background:#0b1410;box-shadow:0 22px 70px #0006;overflow:hidden}.terminal-bar{display:flex;align-items:center;gap:7px;border-bottom:1px solid var(--line);padding:12px 15px;color:var(--muted);font:11px var(--mono)}.dot{height:8px;width:8px;border-radius:50%;background:#e06e62}.dot:nth-child(2){background:#e7bd68}.dot:nth-child(3){background:#74cc8d}.terminal-title{margin-left:auto}.terminal-body{padding:19px;font:12px/1.9 var(--mono);color:#aac0b2}.terminal-body .g{color:var(--green)}.terminal-body .a{color:var(--amber)}.terminal-body .c{color:var(--cyan)}.terminal pre{margin:14px 0 8px;color:var(--green);font:11px/1.2 var(--mono);white-space:pre;overflow:hidden}.cursor{display:inline-block;width:8px;height:14px;background:var(--green);vertical-align:-2px;animation:blink 1s steps(2,start) infinite}@keyframes blink{to{visibility:hidden}}section{padding:72px 0;border-top:1px solid #1a2a22}.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:15px;margin-bottom:28px}.section-head h2{margin:0;font-size:25px;letter-spacing:-.04em}.section-head h2:before{content:"# ";font:16px var(--mono);color:var(--green)}.section-head span{font:11px var(--mono);color:var(--muted)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.card{border:1px solid var(--line);border-radius:8px;background:linear-gradient(145deg,#101b16,#0c1411);padding:23px}.card h3{font:13px var(--mono);color:var(--green);margin:0 0 13px}.card p{margin:0;color:#aebdb3}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:13px;border-left:2px solid #3f7255;background:#0b1510}.fact strong{display:block;color:var(--text);font:12px var(--mono)}.fact small{color:var(--muted);font-size:12px}.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tag{font-size:11px;color:#bdd1c4;border:1px solid #2b4437;border-radius:4px;background:#0a1410;padding:5px 9px}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{position:relative;border:1px solid var(--line);border-radius:8px;background:#0c1511;padding:21px;transition:.2s;overflow:hidden}.project:after{content:"";position:absolute;inset:auto -30px -60px auto;width:150px;height:150px;border:1px dashed #294536;border-radius:50%;opacity:.5}.project:hover{transform:translateY(-3px);border-color:#4b8b63;background:#101c16}.project-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:11px var(--mono)}.project-icon{font:18px var(--mono);color:var(--amber)}.project h3{margin:17px 0 8px;font-size:18px;letter-spacing:-.02em}.project p{color:#aebdb3;margin:0;max-width:48ch;font-size:14px}.project-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;color:var(--muted);font-size:10px}.project-meta span{border:1px solid #263b30;border-radius:3px;padding:3px 7px}.project-link{display:inline-block;margin-top:17px;color:var(--green);font:11px var(--mono)}.project-link:after{content:" ↗"}.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill-box{border:1px solid var(--line);border-radius:7px;padding:17px;background:#0c1511}.skill-box small{display:block;color:var(--amber);font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em}.skill-box strong{display:block;margin-top:7px;font-size:13px}.contact{display:flex;justify-content:space-between;gap:30px;align-items:center;border:1px solid #355342;border-radius:9px;padding:26px;background:linear-gradient(110deg,#102119,#0b1510)}.contact h3{font-size:20px;margin:0}.contact p{color:var(--muted);margin:5px 0 0;font-size:14px}.contact-links{display:flex;gap:9px;flex-wrap:wrap}.contact-links a{font:11px var(--mono);border:1px solid var(--line);padding:8px 11px;border-radius:5px}.contact-links a:hover{border-color:var(--green);color:var(--green)}.footer{display:flex;justify-content:space-between;padding:22px 0 34px;color:var(--muted);font-size:10px}.footer b{color:var(--green)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:62px 0 48px;gap:30px}.hero-art{max-width:520px}.about-grid{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.skill-grid{grid-template-columns:repeat(2,1fr)}.contact{align-items:flex-start;flex-direction:column}.nav{gap:13px}}@media(max-width:520px){.wrap{width:min(100% - 28px,1120px)}.topbar-inner{height:58px}.menu{display:block}.nav{display:none;position:absolute;top:58px;left:0;right:0;padding:16px 20px;background:#09100e;border-bottom:1px solid var(--line);flex-direction:column;gap:13px}.nav.open{display:flex}.hero{padding-top:49px}h1{font-size:46px}.terminal pre{font-size:9px}.section-head{align-items:flex-start;flex-direction:column;gap:5px}section{padding:56px 0}.footer{gap:10px;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="wrap topbar-inner">
+    <a class="brand" href="#top"><b>[DB]</b> / portfolio</a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">[ menu ]</button>
+    <nav class="nav" id="nav" aria-label="Main navigation"><a href="#about">about</a><a href="#projects">projects</a><a href="#skills">skills</a><a href="#contact">contact</a></nav>
+  </div></header>
+  <main id="top" class="wrap">
+    <section class="hero" style="border:0">
+      <div><div class="eyebrow">engineering student // builder</div>
+        <h1>Dhyan Raj<br><span>Bangera</span></h1>
+        <p class="lede">I build practical projects where electronics, code, and mechanical design meet — from Arduino experiments to custom controllers and 3D-printed prototypes.</p>
+        <div class="actions"><a class="button primary" href="#projects">[ view projects ] <span>↓</span></a><a class="button" href="https://github.com/dhyanrajbangera">[ github ↗ ]</a></div>
+      </div>
+      <div class="hero-art"><div class="terminal" aria-label="Terminal window showing an engineering system profile">
+        <div class="terminal-bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="terminal-title">dhyan@workbench:~</span></div>
+        <div class="terminal-body"><div><span class="g">dhyan@workbench</span>:<span class="c">~</span>$ ./profile --now</div>
+          <pre aria-hidden="true">      .-=========-.
+    .'  _  _  _   '.
+   /   [ ][ ][ ]    \
+  |  .-----------.   |
+  |  |  MCU  +   |   |
+  |  |  IDEAS    |   |
+  |  '-----------'   |
+   \   o  o  o     /
+    '._         _.'
+       '-------'</pre>
+          <div><span class="a">FOCUS</span>  embedded systems + design</div><div><span class="a">TOOLS</span>  Arduino / C++ / CAD</div><div><span class="a">MODE</span>   prototype → test → repeat</div><div><span class="g">status:</span> building something useful <span class="cursor"></span></div>
+        </div></div></div>
+    </section>
+    <section id="about"><div class="section-head"><h2>About</h2><span>01 / who-am-i.txt</span></div>
+      <div class="about-grid"><article class="card"><h3>01. /usr/about</h3><p>Aspiring engineer focused on embedded systems and hands-on hardware development. I like turning a rough idea into a working prototype, then refining the electronics, firmware, and enclosure until the pieces feel like one system.</p></article>
+        <div class="facts"><div class="fact"><strong>01 / THINK</strong><small>curiosity first</small></div><div class="fact"><strong>02 / BUILD</strong><small>hands-on prototypes</small></div><div class="fact"><strong>03 / TEST</strong><small>learn by iteration</small></div><div class="fact"><strong>04 / REFINE</strong><small>make it work better</small></div></div></div>
+    </section>
+    <section id="projects"><div class="section-head"><h2>Selected projects</h2><span>02 / ls ./projects</span></div>
+      <div class="projects">
+        <article class="project"><div class="project-top"><span>project_001 / controller</span><span class="project-icon">[ + ]</span></div><h3>DIY Flight Simulator Controller</h3><p>A custom USB flight controller with four potentiometer-based axes, toggle switches, an activation button, and a 3D-printed enclosure.</p><div class="project-meta"><span>Arduino Pro Micro</span><span>C++</span><span>3D printing</span></div><a class="project-link" href="https://github.com/dhyanrajbangera/DIY-Flight-Simulator-Controller">inspect repository</a></article>
+        <article class="project"><div class="project-top"><span>project_002 / game</span><span class="project-icon">[ * ]</span></div><h3>Memory Sequence Game</h3><p>An electronic game that turns a growing sequence of LEDs into a hands-on challenge with button input, buzzer feedback, and a custom enclosure.</p><div class="project-meta"><span>Arduino</span><span>game logic</span><span>electronics</span></div><a class="project-link" href="https://github.com/dhyanrajbangera/Memory-Sequence-Game">inspect repository</a></article>
+        <article class="project"><div class="project-top"><span>project_003 / arcade</span><span class="project-icon">[ <> ]</span></div><h3>Arduino Pixel Arcade</h3><p>A browser-based retro arcade with ten mini-games and a custom Arduino-powered controller connected over Web Serial.</p><div class="project-meta"><span>JavaScript</span><span>Arduino</span><span>Web Serial</span></div><a class="project-link" href="https://github.com/dhyanrajbangera/Arduino-Pixel-Arcade">inspect repository</a></article>
+        <article class="project"><div class="project-top"><span>project_004 / telemetry</span><span class="project-icon">[ ~ ]</span></div><h3>CubeSat Telemetry Dashboard</h3><p>An ESP32 telemetry dashboard collecting live IMU, barometric pressure, and GPS data for a compact satellite-style system.</p><div class="project-meta"><span>ESP32</span><span>C++</span><span>sensors</span></div><a class="project-link" href="https://github.com/dhyanrajbangera/cubesat">inspect repository</a></article>
+      </div>
+    </section>
+    <section id="skills"><div class="section-head"><h2>Workbench</h2><span>03 / cat ./toolkit</span></div>
+      <div class="skill-grid"><div class="skill-box"><small>01 / code</small><strong>C · C++ · Arduino</strong></div><div class="skill-box"><small>02 / hardware</small><strong>MCUs · sensors · electronics</strong></div><div class="skill-box"><small>03 / design</small><strong>CAD · 3D printing · STL</strong></div><div class="skill-box"><small>04 / workflow</small><strong>Git · Arduino IDE · prototyping</strong></div></div>
+      <div class="skills"><span class="tag">embedded systems</span><span class="tag">hardware / software integration</span><span class="tag">rapid prototyping</span><span class="tag">interactive hardware</span><span class="tag">robotics</span></div>
+    </section>
+    <section id="contact"><div class="section-head"><h2>Connect</h2><span>04 / open --channel</span></div>
+      <div class="contact"><div><h3>Have an interesting build in mind?</h3><p>I’m always learning, experimenting, and happy to connect around engineering projects.</p></div><div class="contact-links"><a href="https://github.com/dhyanrajbangera">GitHub ↗</a><a href="https://www.instagram.com/dhyanraj_bangera/">Instagram ↗</a><a href="https://orcid.org/0009-0003-2177-6577">ORCID ↗</a></div></div>
+    </section>
+    <footer class="footer"><span><b>DHYAN RAJ BANGERA</b> // portfolio.exe</span><span>built with curiosity + a little ASCII <span id="year">2026</span></span></footer>
+  </main>
+  <script>
+    const menu=document.getElementById('menu');
+    const nav=document.getElementById('nav');
+    menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+    nav.addEventListener('click',event=>{if(event.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}});
+    document.getElementById('year').textContent=String(new Date().getFullYear());
+  </script>
+</body>
+</html>
